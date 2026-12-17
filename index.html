@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sujit Bhattacharya resume</title>
+<meta name="claude:search" content="An online resume for Sujit Bhattacharya, a computer science student and inventor working across payments, AI and civic tech. It lists a granted payments patent, research, internships, projects, publications, awards, education and skills. Black and white layout with a mint highlight panel, like a one-page CV or portfolio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#000);--ink:light-dark(#0b0b0b,#f2f2f2);--mute:light-dark(#555,#a8a8a8);--rule:light-dark(#e4e4e4,#262626);--mint:#b8f5d0;--field:light-dark(#b8f5d0,#0f2a1c);--fink:light-dark(#0b0b0b,#b8f5d0);--link:light-dark(#0b0b0b,#b8f5d0)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",Inter,system-ui,sans-serif;line-height:1.05;margin:0}
+a{color:var(--link);text-decoration-thickness:1px;text-underline-offset:3px;overflow-wrap:anywhere}
+a:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:2px}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+
+/* hero */
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);min-height:min(88vh,760px)}
+.intro{display:flex;flex-direction:column;justify-content:center;gap:22px}
+.intro h1{font-size:clamp(38px,6vw,64px);font-weight:700;letter-spacing:-.02em}
+.role{font-size:clamp(18px,2vw,21px);font-weight:500;max-width:30ch}
+.intro p{margin:0;max-width:62ch;color:var(--ink)}
+.contact{display:flex;flex-wrap:wrap;gap:8px 22px;font-size:15px;color:var(--mute)}
+.contact a,.contact span{color:var(--ink)}
+.field{background:var(--field);color:var(--fink);display:flex;flex-direction:column;justify-content:center;gap:clamp(18px,3vw,30px)}
+.big{display:grid;gap:4px}
+.big b{font-family:"Space Grotesk",sans-serif;font-size:clamp(34px,5vw,56px);line-height:1;font-weight:700;letter-spacing:-.02em}
+.big span{font-size:16px;max-width:34ch}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 24px;border-top:1.5px solid currentColor;padding-top:22px}
+.facts div{display:grid;gap:2px}
+.facts b{font-family:"Space Grotesk",sans-serif;font-size:clamp(24px,3vw,32px);line-height:1.05}
+.facts span{font-size:14px;line-height:1.4}
+
+/* nav */
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--rule)}
+nav .scroll{display:flex;gap:6px;max-width:1240px;margin:0 auto;padding:8px max(5vw,16px);overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;padding:10px 12px;font-size:15px;font-weight:500;text-decoration:none;border-radius:999px;color:var(--ink)}
+nav a:hover{background:var(--field);color:var(--fink)}
+@media(max-width:900px){nav{position:static}}
+
+/* sections */
+section{border-bottom:1px solid var(--rule)}
+.sec{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:20px 48px}
+.sec h2{font-size:clamp(26px,3vw,34px);font-weight:700}
+.items{display:grid;gap:26px}
+.item h3{font-size:19px;font-weight:700;margin-bottom:4px}
+.item .meta{font-size:14px;color:var(--mute);margin-bottom:6px}
+.item p{margin:0 0 6px;max-width:70ch}
+.item ul{margin:6px 0 0;padding-left:18px;display:grid;gap:6px}
+.tag{display:inline-block;background:var(--field);color:var(--fink);font-size:13px;font-weight:600;padding:2px 10px;border-radius:999px;margin-left:6px;vertical-align:2px}
+
+.awards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:0;border-top:1.5px solid var(--ink)}
+.awards div{padding:16px 16px 16px 0;border-bottom:1px solid var(--rule);display:grid;gap:4px}
+.awards b{font-family:"Space Grotesk",sans-serif;font-size:22px;line-height:1.1}
+.awards span{font-size:15px;color:var(--mute)}
+
+.skills{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:22px 32px}
+.skills h3{font-size:17px;margin-bottom:4px}
+.skills p{margin:0;color:var(--ink)}
+
+footer{font-size:14px;color:var(--mute)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+
+@media(max-width:820px){
+  .hero{grid-template-columns:minmax(0,1fr);min-height:0}
+  .sec{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:420px){.facts{grid-template-columns:minmax(0,1fr)}}
+@media print{nav{display:none}.hero{min-height:0}.field{background:#b8f5d0;color:#000}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="band intro">
+    <h1>Sujit Bhattacharya</h1>
+    <div class="role">Inventor and builder at the intersection of payments, AI and public-interest tech</div>
+    <p>Granted payments patent (assigned to On4Off), currently under enforcement at the Delhi High Court for violation by GooglePay and other companies. Seeded and led large-scale gamification for MyGov Quiz. Undertaking a paper in neuro-symbolic AI research, fintech product discovery and low-level electronics. Published in the Economic Times. Strong record in robotics, math, sport and student leadership.</p>
+    <div class="contact">
+      <span>B.S. Computer Science (minor in Business), Nanyang Technological University</span>
+    </div>
+    <div class="contact">
+      <a href="mailto:sujitbh111@gmail.com">sujitbh111@gmail.com</a>
+      <span>New Delhi, India</span>
+      <a href="https://www.linkedin.com/in/sujit-bhattacharya-6a1463316">LinkedIn</a>
+    </div>
+  </div>
+  <div class="band field" aria-label="Highlights">
+    <div class="big">
+      <b>Granted patent</b>
+      <span>Digital payments, assigned to On4Off; infringement matter before the Delhi High Court</span>
+    </div>
+    <div class="facts">
+      <div><b>Hackathon winner</b><span>MyGov Quiz gamification: initiator of the concept</span></div>
+      <div><b>Rookie All-Star</b><span>FIRST Robotics Competition, Chicago</span></div>
+      <div><b>2 articles</b><span>Economic Times GovTech, on AI and nudge economics</span></div>
+      <div><b>Rank 138</b><span>Ramanujan National Math Challenge, India</span></div>
+    </div>
+  </div>
+</header>
+
+<nav aria-label="Sections"><div class="scroll">
+  <a href="#patent">Patent</a><a href="#research">Research</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#writing">Writing</a><a href="#awards">Awards</a><a href="#leadership">Leadership</a><a href="#education">Education</a><a href="#skills">Skills</a>
+</div></nav>
+
+<main>
+<section id="patent" class="band"><div class="wrap sec">
+  <h2>Patent and legal</h2>
+  <div class="items">
+    <div class="item">
+      <h3>Granted patent: digital payments</h3>
+      <div class="meta">Assignee: On4Off</div>
+      <ul>
+        <li>Alleged infringement by major UPI players; matter sub-judice at the Delhi High Court, with former Supreme Court Judge A.K. Sikri engaged in proceedings.</li>
+        <li>Media coverage: <a href="https://economictimes.indiatimes.com/news/india/delhi-hc-appoints-former-sc-judge-a-k-sikri-as-mediator-in-on4off-trading-vs-npci-patent-dispute/articleshow/117401212.cms">Delhi HC appoints mediator in On4Off Trading vs NPCI</a> (Economic Times)</li>
+        <li><a href="https://economictimes.indiatimes.com/news/india/delhi-hc-issues-notice-to-npci-over-alleged-patent-infringement-on-upi-credit-card-payments/printarticle/119123621.cms">Delhi HC notice to NPCI over alleged patent infringement on UPI credit-card payments</a> (Economic Times)</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section id="research" class="band"><div class="wrap sec">
+  <h2>Research</h2>
+  <div class="items">
+    <div class="item">
+      <h3>Neuro-symbolic AI</h3>
+      <div class="meta">Remote research collaboration</div>
+      <p>Research on “NeuroSymbolic” artificial intelligence, which seeks to build AI systems that are both intelligent and responsible, with Prof. Naveen Ashish (Data Sciences Instructor, University of California, Berkeley; Chief Scientist, Inferlink Corporation).</p>
+    </div>
+  </div>
+</div></section>
+
+<section id="experience" class="band"><div class="wrap sec">
+  <h2>Experience</h2>
+  <div class="items">
+    <div class="item">
+      <h3>Intern, Zerone Microsystems Pvt. Ltd.</h3>
+      <div class="meta">FinTech · 2022</div>
+      <p>Market research on small-merchant payments; identified the low-cost card acceptance opportunity that informed the first patent.</p>
+    </div>
+    <div class="item">
+      <h3>Short-term intern, The/Nudge Institute</h3>
+      <div class="meta">Public health</div>
+      <p>Supported the Government of Madhya Pradesh on a presbyopia free-glasses scheme. <a href="https://www.linkedin.com/posts/sujit-bhattacharya-6a1463316_i-was-happy-and-surprised-to-receive-a-letter-activity-7350542665802768386-SBSJ">Acknowledgement letter</a></p>
+    </div>
+  </div>
+</div></section>
+
+<section id="projects" class="band"><div class="wrap sec">
+  <h2>Selected projects and impact</h2>
+  <div class="items">
+    <div class="item">
+      <h3>MyGov Quiz gamification <span class="tag">Hackathon winner</span></h3>
+      <div class="meta">CivicTech · Initiator</div>
+      <p>Seeded the gamification concept; the Government floated a hackathon. Demo solution hosted at <a href="http://www.MyIndiaQuiz.in">www.MyIndiaQuiz.in</a>.</p>
+    </div>
+    <div class="item">
+      <h3>Regulatory improvement for auto-rickshaw earnings</h3>
+      <div class="meta">Mobility policy</div>
+      <p>Worked with auto-rickshaw unions to seek amendments to the Central Motor Vehicles Rules allowing carriage of 200 kg cargo with appropriate design, enhancing driver income opportunities. Final design being undertaken with IIT Delhi. <a href="https://c.org/sXYyTQNqKx">Campaign link</a></p>
+    </div>
+    <div class="item">
+      <h3>Design and assembly of an AI workstation</h3>
+      <div class="meta">Systems · Civil-society organisation</div>
+      <p>Designed and assembled an on-prem AI workstation (NVIDIA GPU, commodity parts) to run a RAG model on Llama for media monitoring of specific topics, improving data control and eliminating recurring cloud inference costs.</p>
+    </div>
+    <div class="item">
+      <h3>Safety and payments prototyping</h3>
+      <p>Devised a low-cost card-payment solution for micro-retail; created virtual printing and delivery; designed track-based inter-train communications to avoid wiring-error accidents (concept validated; patent filed); and built a virtual printer system fulfilled via quick-commerce.</p>
+    </div>
+    <div class="item">
+      <h3>Digital clock from first principles</h3>
+      <div class="meta">Electronics · IIT Gandhinagar</div>
+      <p>Built a digital clock on a breadboard using resistors, 555 timers, capacitors and an LED display.</p>
+    </div>
+  </div>
+</div></section>
+
+<section id="writing" class="band"><div class="wrap sec">
+  <h2>Publications and writing</h2>
+  <div class="items">
+    <div class="item">
+      <h3>Economic Times (GovTech / AI)</h3>
+      <ul>
+        <li><a href="https://government.economictimes.indiatimes.com/blog/harnessing-ai-for-nudge-economics-transforming-social-impact-through-behavioral-change/123466682">Harnessing AI for Nudge Economics: Transforming Social Impact through Behavioral Change</a></li>
+        <li><a href="https://government.economictimes.indiatimes.com/blog/gamifying-governance-how-nudge-economics-enhances-mygov-quiz-app-engagement/122058967">Gamifying Governance: How Nudge Economics Enhances MyGov Quiz App Engagement</a></li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<section id="awards" class="band"><div class="wrap">
+  <h2 style="font-size:clamp(26px,3vw,34px);margin-bottom:20px">Awards and achievements</h2>
+  <div class="awards">
+    <div><b>Rookie All-Star Award</b><span>FIRST Robotics Competition, Chicago</span></div>
+    <div><b>India rank 138</b><span>Ramanujan National Math Challenge</span></div>
+    <div><b>18th · 35.67 s</b><span>Speedcubing (CFI), Monsoon National 2022, Rubik’s cube</span></div>
+    <div><b>2nd place</b><span>Ethics of AI panel discussion, Student IGF (India IGF / UN IGF)</span></div>
+    <div><b>Startup Award</b><span>“Pets Garden” concept, Student Internet Governance Forum and IIM Calcutta</span></div>
+    <div><b>3rd zonal · 8th Delhi</b><span>Badminton (CBSE 2024), zonal and inter-school</span></div>
+    <div><b>Silver and bronze</b><span>Athletics (school, 2023): shot put silver, discus bronze</span></div>
+    <div><b>World-record attempt</b><span>Participant, PNB MetLife Junior Badminton Championship 2023 (largest tournament)</span></div>
+  </div>
+</div></section>
+
+<section id="leadership" class="band"><div class="wrap sec">
+  <h2>Leadership and service</h2>
+  <div class="items">
+    <div class="item">
+      <h3>Founder, Cheistha Kochhar Good Samaritan Award</h3>
+      <p>A nudge-based recognition encouraging lifesaving public action. Coverage: <a href="https://government.economictimes.indiatimes.com/news/suraj-prakash-vaid-receives-cheistha-kochhar-good-samaritan-award-2024/116369912">Economic Times</a>, <a href="https://www.ptinews.com/story/business/suraj-prakash-vaid-man-of-the-golden-hour-received-the-cheistha-kochhar-good-samaritan-award-2024/2093069">PTI</a>.</p>
+    </div>
+    <div class="item">
+      <h3>Elected house captain</h3>
+      <p>Captain of one of six school houses; member of the Chess Club and Flute Club.</p>
+    </div>
+  </div>
+</div></section>
+
+<section id="education" class="band"><div class="wrap sec">
+  <h2>Education and courses</h2>
+  <div class="items">
+    <div class="item">
+      <h3>Nanyang Technological University</h3>
+      <div class="meta">B.S. Computer Science, minor in Business · Studying</div>
+    </div>
+    <div class="item">
+      <h3>MITx</h3>
+      <p>Introduction to Computer Science and Programming Using Python</p>
+    </div>
+    <div class="item">
+      <h3>Udemy · 2022</h3>
+      <p>Kali Linux, Ethical Hacking and Penetration Testing</p>
+    </div>
+  </div>
+</div></section>
+
+<section id="skills" class="band"><div class="wrap">
+  <h2 style="font-size:clamp(26px,3vw,34px);margin-bottom:20px">Skills</h2>
+  <div class="skills">
+    <div><h3>Programming</h3><p>Python; scripting; basic penetration testing; Linux</p></div>
+    <div><h3>AI / ML</h3><p>RAG pipelines, LLM prompting; introductory neuro-symbolic approaches</p></div>
+    <div><h3>Systems and hardware</h3><p>PC building, NVIDIA GPU setup, electronics prototyping (555 timers, logic)</p></div>
+    <div><h3>Product and policy</h3><p>User research, payments ecosystem, mobility regulation, civic gamification</p></div>
+    <div><h3>Communication</h3><p>Technical writing, op-eds, panels, stakeholder coordination</p></div>
+  </div>
+</div></section>
+</main>
+
+<footer class="band"><div class="wrap">
+  <span>Sujit Bhattacharya</span>
+  <span>sujitbh111@gmail.com · <a href="https://www.linkedin.com/in/sujit-bhattacharya-6a1463316">LinkedIn</a></span>
+</div></footer>
+
+</body>
+</html>
